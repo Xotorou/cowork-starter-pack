@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "cowork-starter-pack",
-      "source": ".",
+      "source": "./plugin",
       "description": "Get started with Claude Cowork in 5 minutes. Sets up a workspace, teaches Claude who you are, and gives you a daily workflow for setting goals, solving problems, and shipping output."
     }
   ]
